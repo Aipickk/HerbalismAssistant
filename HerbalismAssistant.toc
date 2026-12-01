@@ -1,0 +1,26 @@
+## Interface: 16001
+## Title: Herbalism Assistant
+## Title-frFR: Assistant Herboristerie
+## Notes: Shows where to gather herbs from 1 to 300, which herbs give points at your skill, what each herb gives and where it grows, the herbs of your zone, the best herbalism gear, and the color of a herb in its tooltip.
+## Notes-frFR: Affiche où cueillir de 1 à 300, quelles herbes donnent des points à ta compétence, ce que donne chaque herbe et où elle pousse, les herbes de ta zone, le meilleur équipement d'herboriste, et la couleur d'une herbe dans son infobulle.
+## Author: Aipickk
+## Version: 1.0.0
+## Category: Professions
+## Category-frFR: Métiers
+## IconTexture: Interface\AddOns\HerbalismAssistant\Media\Logo
+## SavedVariables: HerbalismAssistantDB
+## AddonCompartmentFunc: HerbalismAssistant_OnAddonCompartmentClick
+
+Locales\enUS.lua
+Locales\frFR.lua
+Locales\NamesFR.lua
+Data.lua
+Items.lua
+Herbs.lua
+Locales\HerbNamesFR.lua
+Sources.lua
+Core.lua
+Tooltip.lua
+Theme.lua
+UI.lua
+Options.lua
