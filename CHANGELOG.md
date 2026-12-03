@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0
+
+- Your herbs on the maps: every herb you gather is saved where you picked it and shown on the world map and around the minimap, with its icon and a border in its color for your skill. Hover an icon to see how many times you picked it there and when. Works in every language; nothing is saved in dungeons.
+- Rank cap warning: when your skill reaches the top of its rank, a message, a sound and a line on screen tell you which rank to train and where.
+- New settings for both, and new commands: /herb map, /herb clear.
+
 ## 1.0.0
 
 - First version: leveling route from 1 to 300 with the herbs that give points at your skill and their color.

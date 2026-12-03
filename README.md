@@ -15,6 +15,8 @@
 - **Herb tooltips**: hover a herb to see its color for you (orange, yellow, green, gray, or too high) and what it gives. You can turn this off in the settings.
 - Opens next to the profession window when you open Herbalism, and closes when you switch to another profession or close it. Once you have moved the window, it always reopens where you left it. You can turn this off in the settings.
 - Item and zone names come from the game, so they appear in your client's language. Herb names are in your client's language too. The interface is in English and French.
+- **Your herbs on the maps**: every herb you gather is saved where you picked it. Open the world map to see them as icons, with a border in their color for your skill; hover one to see how many times you picked it there and when. The herbs around you also show on the minimap. Herbs are recognised by their game object, so it works in every language, and nothing is saved in dungeons.
+- **Rank cap warning**: when your skill reaches the top of its rank (75, 150 or 225), a message tells you which rank to train and where, because the next herbs won't raise your skill.
 
 ## Commands
 
@@ -25,12 +27,14 @@
 - `/herb tooltip` or `/herbo infobulle`: turn the herb tooltips on or off
 - `/herb reset`: move the window back to its default position
 - `/herb minimap` or `/herbo minicarte`: show or hide the minimap button
+- `/herb map` or `/herbo carte`: show or hide the herbs you gathered on the world map and the minimap
+- `/herb clear` or `/herbo effacer`: erase the herbs saved on the maps
 - `/herb help` or `/herbo aide`: list the commands
 
 ## Minimap button and settings
 
 - A button sits around the minimap: left click opens or closes the window, right click opens the settings, and you can drag it around the minimap.
-- Herbalism Assistant has its own page in the game menu: Options > AddOns > Herbalism Assistant. It has a checkbox for the minimap button, one for opening the window automatically and one for the herb tooltips.
+- Herbalism Assistant has its own page in the game menu: Options > AddOns > Herbalism Assistant. It has a checkbox for the minimap button, one for opening the window automatically, one for the herb tooltips, one each for the herbs on the world map and on the minimap, and one for the rank cap warning.
 
 ## Notes
 
@@ -71,6 +75,8 @@ The window uses IM Fell English SC and Crimson Text, under the SIL Open Font Lic
 - **Infobulles des herbes** : passe la souris sur une herbe pour voir sa couleur pour toi (orange, jaune, vert, gris ou trop haut) et ce qu'elle donne. Tu peux le désactiver dans les réglages.
 - S'ouvre à côté de la fenêtre de métier quand tu ouvres l'Herboristerie, et se ferme quand tu passes à un autre métier ou que tu la fermes. Une fois que tu as déplacé la fenêtre, elle se rouvre toujours là où tu l'as laissée. Tu peux le désactiver dans les réglages.
 - Les noms des objets et des zones viennent du jeu, dans la langue de ton client. Les noms des herbes aussi. L'interface est en français et en anglais.
+- **Tes herbes sur les cartes** : chaque herbe que tu récoltes est enregistrée à l'endroit où tu l'as cueillie. Ouvre la carte du monde pour les voir sous forme d'icônes, avec un bord de leur couleur pour ta compétence ; passe la souris sur l'une d'elles pour voir combien de fois tu l'as récoltée là et quand. Les herbes autour de toi s'affichent aussi sur la minicarte. Les herbes sont reconnues par leur objet de jeu, donc ça marche dans toutes les langues, et rien n'est enregistré dans les donjons.
+- **Alerte de plafond** : quand ta compétence atteint le maximum de son rang (75, 150 ou 225), un message te dit quel rang apprendre et où, car les herbes suivantes ne la feront plus monter.
 
 ## Commandes
 
@@ -81,12 +87,14 @@ The window uses IM Fell English SC and Crimson Text, under the SIL Open Font Lic
 - `/herbo infobulle` ou `/herb tooltip` : activer ou désactiver les infobulles des herbes
 - `/herbo reset` : replacer la fenêtre à sa position de départ
 - `/herbo minicarte` ou `/herb minimap` : afficher ou cacher le bouton de la minicarte
+- `/herbo carte` ou `/herb map` : afficher ou cacher les herbes récoltées sur la carte du monde et la minicarte
+- `/herbo effacer` ou `/herb clear` : effacer les herbes enregistrées sur les cartes
 - `/herbo aide` ou `/herb help` : lister les commandes
 
 ## Bouton de la minicarte et réglages
 
 - Un bouton se trouve autour de la minicarte : clic gauche pour ouvrir ou fermer la fenêtre, clic droit pour les réglages, et tu peux le faire glisser autour de la minicarte.
-- Assistant Herboristerie a sa page dans le menu du jeu : Options > AddOns > Assistant Herboristerie. Elle contient une case pour le bouton de la minicarte, une pour l'ouverture automatique et une pour les infobulles des herbes.
+- Assistant Herboristerie a sa page dans le menu du jeu : Options > AddOns > Assistant Herboristerie. Elle contient une case pour le bouton de la minicarte, une pour l'ouverture automatique, une pour les infobulles des herbes, une pour les herbes sur la carte du monde, une pour celles de la minicarte et une pour l'alerte de plafond.
 
 ## Remarques
 
