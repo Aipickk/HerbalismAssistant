@@ -9,7 +9,7 @@ end
 ns.N = N
 
 -- Leveling route from 1 to 300 by gathering herbs. Steps 1 to 225 follow
--- Wowhead's Herbalism guide for WoW Forever (updated 21 November 2026);
+-- Wowhead's Herbalism guide for WoW Forever (updated 8 December 2026);
 -- the zones from 225 to 300 come from the number of herbs on Wowhead's
 -- maps.
 --   min, max : skill range of the step
@@ -21,7 +21,7 @@ ns.STEPS = {
     { min = 1,   max = 70,  label = "ZONES_STARTER", herb = 2447,
       zones = { A = { 12, 1, 141 }, H = { 14, 215, 85 }, N = { 16593 } } },
     { min = 70,  max = 115, herb = 785, note = "NOTE_STRANGLEKELP",
-      zones = { A = { 148, 38 }, H = { 130, 17 } } },
+      zones = { A = { 148, 38 }, H = { 130 } } },
     { min = 115, max = 170, herb = 3356,
       zones = { A = { 11 }, N = { 267, 406 } } },
     { min = 170, max = 205, herb = 3821,

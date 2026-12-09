@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Route from 70 to 115: The Barrens is no longer suggested, as in Wowhead's Herbalism guide of 8 December 2026 (Darkshore, Loch Modan, Silverpine Forest).
+
 ## 1.1.0
 
 - Your herbs on the maps: every herb you gather is saved where you picked it and shown on the world map and around the minimap, with its icon and a border in its color for your skill. Hover an icon to see how many times you picked it there and when. Works in every language; nothing is saved in dungeons.
