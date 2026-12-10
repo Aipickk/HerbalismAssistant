@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2
+
+- Fix: the first time you opened the window after logging in, some of its texts could stay empty until a /reload. The window's fonts now load as soon as you log in, and its texts are written again once the fonts are ready.
+
 ## 1.1.1
 
 - Route from 70 to 115: The Barrens is no longer suggested, as in Wowhead's Herbalism guide of 8 December 2026 (Darkshore, Loch Modan, Silverpine Forest).
