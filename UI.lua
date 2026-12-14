@@ -540,6 +540,9 @@ local function RefreshStepPage(skill, bonus)
     if skill < 75 then
         lines[#lines + 1] = L["FIND_HERBS"]
     end
+    if ns.IsTauren() then
+        lines[#lines + 1] = L["NOTE_TAUREN"]
+    end
     ui.stepInfo:SetText(table.concat(lines, "\n"))
     ui.stepCard:SetHeight(26 + headHeight + 10 + 6 + 8 + ui.stepInfo:GetStringHeight() + 12)
     ui.stepCard:Show()
@@ -953,7 +956,11 @@ local function BuildGearPage()
         ns.Refresh()
     end)
 
-    ui.gearList = ScrollCard(page, 32)
+    ui.gearStack = Text(page, "GameFontDisableSmall", C.muted, INNER)
+    ui.gearStack:SetPoint("TOPLEFT", 2, -28)
+    ui.gearStack:SetText(string.format(L["GEAR_STACK"], ns.MAX_BONUS))
+
+    ui.gearList = ScrollCard(page, 58)
     ui.gearList.empty:SetText(L["GEAR_NOTHING"])
 
     ui.bankNote = Text(page, "GameFontDisableSmall", C.muted, INNER)

@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.2.0
+
+English:
+- Gear tab: new Death Lotus line with where to get it. It has no node of its own: it comes from Demonsage (6.8%) and Marefoil (6.3%) in Mount Hyjal, the Lotus Claw gloves enchantment, the Black Market vendor Mister Graphed in Riverglades (47 g 50 s), and Undermine satchels and crates.
+- Gear tab: the Lotus Claw formula now shows its price (10 Deadwood Tribal Beads) and the reputation it needs (Honored with Barkskin Burrow).
+- Gear tab: Herbalism bonuses stack up to +25 (best gloves +5, best gloves enchantment +5, Goldthorn Tea +15).
+- Tauren: in Forever, Cultivation no longer adds +15 Herbalism; it grows a copy of a nearby herb that you can gather without the skill (3 sec cast, 15 min cooldown). Shown on the Step tab.
+- Herbs tab: Demonsage and Marefoil updated (what they give and number on the map, Wowhead 15 December 2026), with a note on the Death Lotus.
+- Checked against Wowhead's Herbalism guide of 12 December 2026: the route from 1 to 225 does not change, and the skill and colors of every herb up to 300 match its new herb table.
+
+Français :
+- Onglet Équipement : nouvelle ligne Lotus mortifère avec où l'obtenir. Il n'a pas de point de récolte à lui : il vient de la Sauge démoniaque (6,8 %) et du Hantefeuille (6,3 %) au mont Hyjal, de l'enchantement de gants Griffe du lotus, du vendeur du marché noir Monsieur Graph aux Rives Claires (47 po 50 pa), et des sacoches et caisses de Terremine.
+- Onglet Équipement : la formule Griffe du lotus affiche maintenant son prix (10 Perles tribales mort-bois) et la réputation demandée (Honoré auprès du Terrier des Peau-d'écorce).
+- Onglet Équipement : les bonus d'Herboristerie se cumulent jusqu'à +25 (meilleurs gants +5, meilleur enchantement de gants +5, Thé de dorépine +15).
+- Tauren : dans Forever, Culture ne donne plus +15 en Herboristerie ; elle fait pousser une copie d'une herbe proche, que tu peux cueillir sans la compétence (3 s d'incantation, 15 min de recharge). Affiché dans l'onglet Étape.
+- Onglet Herbes : Sauge démoniaque et Hantefeuille mises à jour (ce qu'elles donnent et nombre sur la carte, Wowhead du 15 décembre 2026), avec une remarque sur le Lotus mortifère.
+- Vérifié avec le guide d'Herboristerie de Wowhead du 12 décembre 2026 : la route de 1 à 225 ne change pas, et la compétence et les couleurs de chaque herbe jusqu'à 300 correspondent à son nouveau tableau des herbes.
+
 ## 1.1.4
 
 English:

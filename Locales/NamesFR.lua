@@ -15,6 +15,7 @@ ns.NAMES_FR = {
     ["Crazed Ancient"] = "Ancien affolé",
     ["Cylania Rootstalker"] = "Cylania Traqueracine",
     ["Dala Fairmaw"] = "Dala Clairegueule",
+    ["Mister Graphed"] = "Monsieur Graph",
     ["Dig Rat Stew"] = "Brouet de rat",
     ["Eleyna Duskbreeze"] = "Eleyna Vespebrise",
     ["Emrys Flintbeard"] = "Emrys Barbe-de-silex",

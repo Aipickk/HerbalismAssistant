@@ -451,6 +451,15 @@ function ns.OwnsItem(itemID)
     return ns.GetItemCount(itemID) > 0 or IsEquipped(itemID)
 end
 
+-- True for a Tauren (racial Cultivation, changed in Forever).
+function ns.IsTauren()
+    if not UnitRace then
+        return false
+    end
+    local _, raceFile = UnitRace("player")
+    return raceFile == "Tauren"
+end
+
 -- Herbalism bonus item the player wears (best one), or nil.
 function ns.BestOwnedGear()
     local best
