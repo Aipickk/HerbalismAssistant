@@ -65,7 +65,7 @@ L["OR"] = " ou "
 L["RESET_DONE"] = "Position de la fenêtre remise à zéro."
 L["ROUTE_CREDIT"] = "Route : guide Wowhead (1-225) et cartes des herbes (225-300)"
 L["BANK_NOTE"] = "Ouvre ta banque une fois pour qu'elle soit comptée."
-L["HELP"] = "Commandes : /herbo (afficher ou cacher), /herbo herbes (onglet des herbes), /herbo ici (herbes de la zone), /herbo equipement (onglet équipement), /herbo infobulle (infobulles des herbes activées ou non), /herbo reset (remettre la fenêtre à sa place), /herbo minicarte (afficher ou cacher le bouton de la minicarte), /herbo carte (herbes récoltées sur les cartes, oui ou non), /herbo effacer (effacer les herbes enregistrées sur les cartes)."
+L["HELP"] = "Commandes : /herbo (afficher ou cacher), /herbo herbes (onglet des herbes), /herbo ici (herbes de la zone), /herbo equipement (onglet équipement), /herbo infobulle (infobulles des herbes activées ou non), /herbo reset (remettre la fenêtre à sa place), /herbo minicarte (afficher ou cacher le bouton de la minicarte), /herbo carte (herbes récoltées sur les cartes, oui ou non), /herbo effacer (effacer les herbes enregistrées sur les cartes), /herbo nouveautes (les nouveautés)."
 L["AUTO_OPEN"] = "S'ouvrir quand tu ouvres l'Herboristerie dans la fenêtre de métier, et se fermer ensuite"
 L["TOOLTIP_OPTION"] = "Afficher dans l'infobulle d'une herbe sa couleur pour toi et ce qu'elle donne"
 L["TOOLTIP_ON"] = "Infobulles des herbes : activées."
@@ -134,3 +134,7 @@ L["NODES_OFF"] = "Les herbes que tu as récoltées sont cachées des cartes. Ell
 L["NODES_CLEARED"] = "Toutes les herbes enregistrées sur les cartes ont été effacées."
 L["CAP_REACHED"] = "Ta compétence d'Herboristerie est au maximum de son rang (%d/%d) : récolter ne la fera plus monter."
 L["CAP_SHORT"] = "Herboristerie au maximum (%d) : apprends le rang suivant"
+
+-- Correctifs de Blizzard du 17 décembre 2026
+L["BONUS_LOTUS"] = "Bonus : 1 à 3 %% de chance d'avoir aussi : %s"
+L["DOUBLE_HERBS"] = "Depuis le 17 décembre 2026, un point de récolte donne deux fois plus d'herbes en moyenne."

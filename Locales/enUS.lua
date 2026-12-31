@@ -64,7 +64,7 @@ L["OR"] = " or "
 L["RESET_DONE"] = "Window position reset."
 L["ROUTE_CREDIT"] = "Route: Wowhead guide (1-225) and herb maps (225-300)"
 L["BANK_NOTE"] = "Open your bank once so it can be counted."
-L["HELP"] = "Commands: /herb (show or hide), /herb herbs (herbs tab), /herb here (herbs of the zone), /herb gear (gear tab), /herb tooltip (herb tooltips on or off), /herb reset (reset window position), /herb minimap (show or hide the minimap button), /herb map (herbs you gathered on the maps, on or off), /herb clear (erase the herbs saved on the maps)."
+L["HELP"] = "Commands: /herb (show or hide), /herb herbs (herbs tab), /herb here (herbs of the zone), /herb gear (gear tab), /herb tooltip (herb tooltips on or off), /herb reset (reset window position), /herb minimap (show or hide the minimap button), /herb map (herbs you gathered on the maps, on or off), /herb clear (erase the herbs saved on the maps), /herb news (what's new)."
 L["AUTO_OPEN"] = "Open when you open Herbalism in the profession window, and close afterwards"
 L["TOOLTIP_OPTION"] = "Show the color of a herb and what it gives in its tooltip"
 L["TOOLTIP_ON"] = "Herb tooltips: on."
@@ -133,3 +133,7 @@ L["NODES_OFF"] = "The herbs you gathered are hidden from the maps. They are stil
 L["NODES_CLEARED"] = "Every herb saved on the maps has been erased."
 L["CAP_REACHED"] = "Your Herbalism is at the top of its rank (%d/%d): gathering won't raise it any more."
 L["CAP_SHORT"] = "Herbalism capped at %d: learn the next rank"
+
+-- Blizzard hotfixes of 17 December 2026
+L["BONUS_LOTUS"] = "Bonus: 1 to 3%% chance of an extra %s"
+L["DOUBLE_HERBS"] = "Since 17 December 2026, a node gives twice as many herbs on average."

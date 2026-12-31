@@ -713,7 +713,7 @@ local function BuildHerbsPage()
     local page = ui.pages.herbs
     ui.herbsInfo = Text(page, "GameFontHighlightSmall", C.muted, INNER)
     ui.herbsInfo:SetPoint("TOPLEFT", 2, -2)
-    ui.herbsInfo:SetText(L["HERBS_INFO"])
+    ui.herbsInfo:SetText(L["HERBS_INFO"] .. " " .. L["DOUBLE_HERBS"])
     ui.herbsList = ScrollCard(page, 34)
     ui.herbsCredit = Text(page, "GameFontDisableSmall", C.muted, INNER)
     ui.herbsCredit:SetPoint("BOTTOMLEFT", 2, 2)
@@ -726,6 +726,7 @@ local function HerbLines(herb)
         ns.ColorsText(herb),
         string.format(L["GIVES"], ns.LootText(herb, 6)),
     }
+    lines[#lines + 1] = ns.LotusText(herb)
     if herb.grows then
         lines[#lines + 1] = string.format(L["GROWS"], L["GROWS_" .. strupper(herb.grows)])
     end
@@ -736,6 +737,9 @@ local function HerbLines(herb)
 end
 
 local function RefreshHerbsPage(effective)
+    -- The list starts under the text, however many lines it takes.
+    local top = math.max(34, math.ceil(ui.herbsInfo:GetStringHeight() or 0) + 8)
+    ui.herbsList.card:SetPoint("TOPLEFT", 0, -top)
     local entries = {}
     for _, herb in ipairs(ns.HERBS) do
         local lines = HerbLines(herb)

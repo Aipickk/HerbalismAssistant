@@ -9,7 +9,7 @@ end
 ns.N = N
 
 -- Leveling route from 1 to 300 by gathering herbs. Steps 1 to 225 follow
--- Wowhead's Herbalism guide for WoW Forever (updated 12 December 2026);
+-- Wowhead's Herbalism guide for WoW Forever (updated 24 December 2026);
 -- the zones from 225 to 300 come from the number of herbs on Wowhead's
 -- maps (the guide's herb table goes up to 300 but its route stops at 225).
 --   min, max : skill range of the step
@@ -106,6 +106,9 @@ ns.HERB_ITEMS = {
 -- Herbalism bonuses stack up to +25 (Wowhead guide, 12 December 2026): the
 -- best gloves (+5), the best gloves enchantment (+5) and Goldthorn Tea (+15).
 ns.MAX_BONUS = 25
+
+-- Item given as a bonus by the herbs marked "lotus" (Herbs.lua).
+ns.BLACK_LOTUS = 13468
 
 ns.MAX_SKILL = 300
 ns.SKILL_LINE = 182

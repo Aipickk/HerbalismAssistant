@@ -390,6 +390,14 @@ function ns.LootText(herb, max)
     return table.concat(parts, ", ")
 end
 
+-- "Bonus: 1 to 3% chance of an extra Black Lotus", or nil.
+function ns.LotusText(herb)
+    if not herb.lotus then
+        return nil
+    end
+    return string.format(ns.L["BONUS_LOTUS"], ns.GetItemName(ns.BLACK_LOTUS) or ns.L["LOADING"])
+end
+
 -- Area ID of the zone the player is in, if we have herb data for it.
 function ns.CurrentHerbZone()
     local names = {}
@@ -761,6 +769,9 @@ SlashCmdList["HERBALISMASSISTANT"] = function(msg)
         ns.Print(ns.db.tooltip and L["TOOLTIP_ON"] or L["TOOLTIP_OFF"])
     elseif msg == "reset" then
         ns.ResetPosition()
+        if ns.ResetNewsPosition then
+            ns.ResetNewsPosition()
+        end
         ns.Print(L["RESET_DONE"])
     elseif msg == "minimap" or msg == "minicarte" then
         local m = ns.db.minimap or {}
@@ -773,6 +784,8 @@ SlashCmdList["HERBALISMASSISTANT"] = function(msg)
     elseif msg == "clear" or msg == "effacer" then
         ns.ClearNodes()
         ns.Print(L["NODES_CLEARED"])
+    elseif msg == "news" or msg == "nouveautes" or msg == "nouveautés" then
+        ns.ToggleNews()
     elseif msg == "help" or msg == "aide" or msg == "?" then
         ns.Print(L["HELP"])
     else

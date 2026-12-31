@@ -36,6 +36,10 @@ local function AddLines(tooltip)
         tooltip:AddLine(string.format(L["TIP_SKILL_UNKNOWN"], herb.skill), 0.82, 0.70, 0.45)
     end
     tooltip:AddLine(string.format(L["GIVES"], ns.LootText(herb, 4)), 0.72, 0.68, 0.58, true)
+    local lotus = ns.LotusText(herb)
+    if lotus then
+        tooltip:AddLine(lotus, 0.72, 0.68, 0.58, true)
+    end
     tooltip:Show()
 end
 

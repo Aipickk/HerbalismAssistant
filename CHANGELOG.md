@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.3.0
+
+English:
+- Herbs tab and herb tooltips: Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage, Plaguebloom, Icecap, Black Lotus, Demonsage and Marefoil show their 1 to 3% chance of a bonus Black Lotus (Blizzard hotfixes, 17 December 2026).
+- Herbs tab: reminds you that each herb node now gives twice as many herbs on average (same hotfixes; not the scarce materials).
+- Checked against Wowhead's Herbalism guide of 24 December 2026: the route does not change.
+- What's new window: after each update, the changes open once at login (never in combat, nothing on a fresh install). "Don't show again" box, and /herb news opens it again.
+
+Français :
+- Onglet Herbes et infobulles des herbes : Gromsang, Sansam doré, Feuillerêve, Sauge-argent des montagnes, Fleur de peste, Calot de glace, Lotus noir, Sauge démoniaque et Hantefeuille affichent leur chance de 1 à 3 % de donner un Lotus noir en bonus (correctifs de Blizzard du 17 décembre 2026).
+- Onglet Herbes : rappelle que chaque point de récolte donne maintenant deux fois plus d'herbes en moyenne (mêmes correctifs ; pas les matériaux rares).
+- Vérifié avec le guide d'Herboristerie de Wowhead du 24 décembre 2026 : la route ne change pas.
+- Fenêtre des nouveautés : après chaque mise à jour, les changements s'ouvrent une fois à la connexion (jamais en combat, rien sur une installation neuve). Case « Ne plus afficher », et /herbo nouveautes la rouvre.
+
 ## 1.2.0
 
 English:

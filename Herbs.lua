@@ -16,6 +16,9 @@ local _, ns = ...
 --   grows   : where it grows (open ground, trees, hills, water...)
 --   same    : true when the herb node has the name of its herb item
 --   loot    : { item, chance in tenths of a percent } (at least 0.5%)
+--   lotus   : true when the herb has a 1-3% chance to also give a bonus
+--             Black Lotus (Blizzard hotfixes of 17 December 2026, which also
+--             doubled the average number of herbs of every node)
 --   zones   : { area ID, number of herbs on Wowhead's map (0 = unknown) }
 ns.HERBS = {
     { key = "peacebloom", objects = { 1618, 3724 }, name = "Peacebloom", skill = 1, herb = 2447, grows = "open", same = true,
@@ -87,31 +90,31 @@ ns.HERBS = {
     { key = "ghostmushroom", objects = { 142144 }, name = "Ghost Mushroom", skill = 245, herb = 8845, grows = "caves", same = true,
       loot = { { 8845, 973 }, { 249274, 113 }, { 268418, 10 } },
       zones = { { 47, 44 }, { 405, 8 } } },
-    { key = "gromsblood", objects = { 142145, 176637 }, name = "Gromsblood", skill = 250, herb = 8846, grows = "open", same = true,
+    { key = "gromsblood", objects = { 142145, 176637 }, name = "Gromsblood", skill = 250, herb = 8846, grows = "open", same = true, lotus = true,
       loot = { { 8846, 978 }, { 249274, 120 }, { 11514, 36 }, { 268418, 7 } },
       zones = { { 361, 61 }, { 4, 42 }, { 405, 21 }, { 331, 13 } } },
-    { key = "sansam", objects = { 176583, 176638, 180167 }, name = "Golden Sansam", skill = 260, herb = 13464, grows = "open", same = true,
+    { key = "sansam", objects = { 176583, 176638, 180167 }, name = "Golden Sansam", skill = 260, herb = 13464, grows = "open", same = true, lotus = true,
       loot = { { 13464, 994 }, { 249274, 117 }, { 11514, 9 }, { 268418, 7 } },
       zones = { { 16, 82 }, { 490, 66 }, { 139, 37 }, { 361, 30 }, { 46, 24 }, { 47, 22 }, { 1377, 19 }, { 357, 17 }, { 1977, 0 } } },
-    { key = "dreamfoil", objects = { 176584, 176639, 180168 }, name = "Dreamfoil", skill = 270, herb = 13463, grows = "open", same = true,
+    { key = "dreamfoil", objects = { 176584, 176639, 180168 }, name = "Dreamfoil", skill = 270, herb = 13463, grows = "open", same = true, lotus = true,
       loot = { { 13463, 989 }, { 249274, 114 }, { 268418, 9 }, { 11514, 9 } },
       zones = { { 16, 91 }, { 139, 89 }, { 490, 64 }, { 361, 42 }, { 46, 38 }, { 28, 37 }, { 1377, 37 }, { 616, 4 }, { 1977, 0 } } },
-    { key = "silversage", objects = { 176586, 176640, 180166 }, name = "Mountain Silversage", skill = 280, herb = 13465, grows = "high", same = true,
+    { key = "silversage", objects = { 176586, 176640, 180166 }, name = "Mountain Silversage", skill = 280, herb = 13465, grows = "high", same = true, lotus = true,
       loot = { { 13465, 990 }, { 249274, 116 }, { 268418, 11 }, { 11514, 6 } },
       zones = { { 618, 88 }, { 139, 83 }, { 16, 59 }, { 490, 53 }, { 46, 44 }, { 361, 34 }, { 1377, 31 }, { 28, 20 }, { 616, 18 }, { 1977, 0 } } },
-    { key = "plaguebloom", objects = { 176587, 176641 }, name = "Plaguebloom", skill = 285, herb = 13466, grows = "open", same = true,
+    { key = "plaguebloom", objects = { 176587, 176641 }, name = "Plaguebloom", skill = 285, herb = 13466, grows = "open", same = true, lotus = true,
       loot = { { 13466, 983 }, { 249274, 131 }, { 11514, 21 }, { 268418, 10 } },
       zones = { { 139, 191 }, { 28, 91 }, { 361, 68 } } },
-    { key = "icecap", objects = { 176588 }, name = "Icecap", skill = 290, herb = 13467, grows = "hills", same = true,
+    { key = "icecap", objects = { 176588 }, name = "Icecap", skill = 290, herb = 13467, grows = "hills", same = true, lotus = true,
       loot = { { 13467, 987 }, { 249274, 125 }, { 268418, 12 } },
       zones = { { 618, 170 } } },
-    { key = "blacklotus", objects = { 176589 }, name = "Black Lotus", skill = 300, herb = 13468, grows = "open", same = true,
+    { key = "blacklotus", objects = { 176589 }, name = "Black Lotus", skill = 300, herb = 13468, grows = "open", same = true, lotus = true,
       loot = { { 13468, 996 }, { 249274, 111 } },
       zones = { { 46, 45 }, { 1377, 43 }, { 618, 41 }, { 139, 33 } } },
-    { key = "demonsage", objects = { 566786 }, name = "Demonsage", skill = 300, herb = 248821, note = "NOTE_HYJAL_LOTUS", same = true,
+    { key = "demonsage", objects = { 566786 }, name = "Demonsage", skill = 300, herb = 248821, note = "NOTE_HYJAL_LOTUS", same = true, lotus = true,
       loot = { { 248821, 868 }, { 13465, 939 }, { 249274, 133 }, { 248822, 68 } },
       zones = { { 616, 76 } } },
-    { key = "marefoil", objects = { 566788 }, name = "Marefoil", skill = 300, herb = 248823, note = "NOTE_HYJAL_LOTUS", same = true,
+    { key = "marefoil", objects = { 566788 }, name = "Marefoil", skill = 300, herb = 248823, note = "NOTE_HYJAL_LOTUS", same = true, lotus = true,
       loot = { { 248823, 892 }, { 13463, 924 }, { 249274, 119 }, { 248822, 63 } },
       zones = { { 616, 34 } } },
 }
